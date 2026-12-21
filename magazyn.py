@@ -1,7 +1,3 @@
-# Zapisujemy kod do pliku magazyn.py przy użyciu magii Colab
-
-with open('magazyn.py', 'w', encoding='utf-8') as f:
-    f.write('''# -*- coding: utf-8 -*-
 import pandas as pd
 import random
 
