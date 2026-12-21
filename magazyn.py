@@ -82,4 +82,3 @@ def wydanie(df, nazwa, n):
     nowy_df.loc[indeks, "liczba"] = obecny_stan - n
     return nowy_df
 ''')
-print("Plik magazyn.py został pomyślnie utworzony.")
