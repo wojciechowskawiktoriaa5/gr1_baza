@@ -47,4 +47,3 @@ def wydanie(df, nazwa, n):
         raise ValueError(f"Błąd: Niewystarczająca ilość towaru '{nazwa_znormalizowana}'. Dostępne: {obecny_stan} szt., próba wydania: {n} szt.")
     nowy_df.loc[indeks, "liczba"] = obecny_stan - n
     return nowy_df
-"""
