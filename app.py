@@ -68,5 +68,3 @@ st.dataframe(
     use_container_width=True,
     hide_index=True
 )
-''')
-print("Plik app.py został pomyślnie utworzony.")
