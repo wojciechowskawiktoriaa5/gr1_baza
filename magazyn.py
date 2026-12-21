@@ -2,10 +2,10 @@ import pandas as pd
 import random
 
 def generuj_towary(seed=42):
-    \"\"\"
+    """
     Generuje początkową listę 6-8 przykładowych towarów dla magazynu elektroniki.
     Używa generatora z określonym ziarnem (seed) w celu powtarzalności wyników.
-    \"\"\"
+    """
     generator = random.Random(seed)
     
     # Przykładowe towary dla wariantu magazynu elektroniki
@@ -29,9 +29,9 @@ def generuj_towary(seed=42):
     return pd.DataFrame(dane, columns=["nazwa", "liczba"])
 
 def przyjecie(df, nazwa, n):
-    \"\"\"
+    """
     Przyjmuje towar do magazynu. Zwraca nowy DataFrame (pracuje na kopii).
-    \"\"\"
+    """
     if n <= 0:
         raise ValueError("Ilość przyjmowanego towaru musi być większa od zera.")
         
@@ -54,10 +54,10 @@ def przyjecie(df, nazwa, n):
     return nowy_df
 
 def wydanie(df, nazwa, n):
-    \"\"\"
+   """
     Wydaje towar z magazynu. Zwraca nowy DataFrame (pracuje na kopii).
     Zgłasza ValueError, jeśli towaru nie ma lub stan jest niewystarczający.
-    \"\"\"
+    """
     if n <= 0:
         raise ValueError("Ilość wydawanego towaru musi być większa od zera.")
         
@@ -81,4 +81,3 @@ def wydanie(df, nazwa, n):
     # Zmniejszenie stanu magazynowego (towar zostaje w tabeli nawet przy stanie 0)
     nowy_df.loc[indeks, "liczba"] = obecny_stan - n
     return nowy_df
-''')
